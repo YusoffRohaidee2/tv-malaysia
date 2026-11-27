@@ -2692,18 +2692,8 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5606/default_primary.mpd
 #EXTINF:-1 tvg-id="OhMyCeria" tvg-name="Oh My Ceria" group-title="Kids & Animation" tvg-logo="https://datastore.vr.ctrp.sooka.my/content/images/e434ccOhMyCeria_IVP_LAND_917x516.jpg",136 Oh My Ceria!
 https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_7/dash.mpd
 
-#EXTINF:-1 tvg-id="Animax" tvg-name="Animax HD" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.png?width=330" group-title="Kids & Animation",472 Animax HD [VIsion+]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/animax/index.m3u8
-
-#EXTINF:-1 tvg-id="Animax" tvg-name="Animax HD" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.png?width=330" group-title="Kids & Animation",472 Animax HD [Wewatch Asia] (Server 2)
-https://cdn1.wewatch.asia/b3A9WTJsa1BUazNNVFJHUXpsRE1qWTBNRFEzTkRBNU9URkRORUl3TVRWR01VWkVRakV6Sm5OMFBXeHBkbVVtYzNSNVBXaHNjdyUzZCUzZCZ0b2s9Njk3YmU0ODE1ZWNiNjc2ZjBhNjk2ZTNjNzZhMWRiM2U2YTA5YzYyOCZkZXZpZD1kY2ZhZWZhNzNhNjM4ZGZhMmNjZGM2M2VmNzUyZTVjNw==/1080P_h264_master.m3u8
-
-#EXTINF:-1 tvg-id="DreamWorksChannelAsia.us@SD" group-title="Kids & Animation",550 DreamWorks [Vision+]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/dreamworks/index.m3u8
+#EXTINF:-1 tvg-id="Animax" tvg-name="Animax HD" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.png?width=330" group-title="Kids & Animation",472 Animax HD [Wewatch Asia]
+https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://cdn1.wewatch.asia/b3A9WTJsa1BUazNNVFJHUXpsRE1qWTBNRFEzTkRBNU9URkRORUl3TVRWR01VWkVRakV6Sm5OMFBXeHBkbVVtYzNSNVBXaHNjdyUzZCUzZCZ0b2s9Njk3YmU0ODE1ZWNiNjc2ZjBhNjk2ZTNjNzZhMWRiM2U2YTA5YzYyOCZkZXZpZD1kY2ZhZWZhNzNhNjM4ZGZhMmNjZGM2M2VmNzUyZTVjNw==/1080P_h264_master.m3u8
 
 #EXTINF:-1 tvg-id="AstroTutorTV" tvg-name="Astro Tutor TV" group-title="Kids & Animation" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_kids.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png",603 Astro Tutor TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3271,29 +3261,9 @@ http://tv.cloudcdn.me:80/live.ts?channelId=125431&uid=19260&deviceMac=00:1A:79:0
 #EXTVLCOPT:avcodec-hw=any
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
-http://4kgood.org:80/live/moussa2024_692087/i4qwNfPg/1163684.m3u8
-
-#EXTINF:-1 tvg-id="AstroPremierLeague" tvg-name="Astro Premier League" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/536_144.png" group-title="Sports",811 Astro Premier League HD (Backup 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
 http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/1163684.m3u8
 
 #EXTINF:-1 tvg-id="AstroPremierLeague2" tvg-name="Astro Premier League 2" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/537_144.png" group-title="Sports",812 Astro Premier League 2 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-http://4kgood.org:80/live/moussa2024_692087/i4qwNfPg/1163986.m3u8
-
-#EXTINF:-1 tvg-id="AstroPremierLeague2" tvg-name="Astro Premier League 2" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/537_144.png" group-title="Sports",812 Astro Premier League 2 HD (Backup)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; MiTV-AXSO0 Build/QTZCS200912.005) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.159 Safari/537.36
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
@@ -3981,6 +3951,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
+#EXTINF:-1 group-title="TSN Sports Channels" group-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg",TSN+ (Live Events)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+
 #EXTINF:-1 tvg-chno="208" tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="TSN Sports Channels" group-logo="https://www.bellmedia.ca/lede/wp-content/uploads/2024/09/18581592_10155403529061055_8240563011649656197_n.jpg",TSN The Ocho (1080p)
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
 
@@ -4061,352 +4036,42 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 
 # --- HUB PREMIER CHANNELS ---
 
-# --- HUB PREMIER CHANNELS ---
-
-#EXTINF:-1 tvg-id="Hub Premier 1" tvg-name="Hub Premier 1" group-title="Starhub Sports Channels" tvg-logo="https://i.ibb.co/G4zVGddt/Hub-Premier1.png",Hub Premier 1 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1326.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 1" tvg-name="Hub Premier 1" group-title="Starhub Sports Channels" tvg-logo="https://i.ibb.co/G4zVGddt/Hub-Premier1.png",Hub Premier 1 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314077&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314077&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314077&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620786&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 1" tvg-name="Hub Premier 1" group-title="Starhub Sports Channels" tvg-logo="https://i.ibb.co/G4zVGddt/Hub-Premier1.png",Hub Premier 1
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032529&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 2" tvg-name="Hub Premier 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/mrZwamR.png",Hub Premier 2 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1325.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 2" tvg-name="Hub Premier 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/mrZwamR.png",Hub Premier 2 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314088&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314088&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314088&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620787&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 2" tvg-name="Hub Premier 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/mrZwamR.png",Hub Premier 2
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032528&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 3" tvg-name="Hub Premier 3" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/0A6bP0g.png",Hub Premier 3 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1324.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 3" tvg-name="Hub Premier 3" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/0A6bP0g.png",Hub Premier 3 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146834
-
-#EXTINF:-1 tvg-id="Hub Premier 3" tvg-name="Hub Premier 3" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/0A6bP0g.png",Hub Premier 3 (Server 3)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314079&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314079&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314079&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620784&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 3" tvg-name="Hub Premier 3" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/0A6bP0g.png",Hub Premier 3
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032527&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 4" tvg-name="Hub Premier 4" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/RTgyfAe.png",Hub Premier 4 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1323.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 4" tvg-name="Hub Premier 4" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/RTgyfAe.png",Hub Premier 4 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146833
-
-#EXTINF:-1 tvg-id="Hub Premier 4" tvg-name="Hub Premier 4" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/RTgyfAe.png",Hub Premier 4 (Server 3)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314080&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314080&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314080&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620783&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 4" tvg-name="Hub Premier 4" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/RTgyfAe.png",Hub Premier 4
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032526&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 5" tvg-name="Hub Premier 5" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/XhX3oUI.png",Hub Premier 5 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1322.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 5" tvg-name="Hub Premier 5" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/XhX3oUI.png",Hub Premier 5 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146832
-
-#EXTINF:-1 tvg-id="Hub Premier 5" tvg-name="Hub Premier 5" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/XhX3oUI.png",Hub Premier 5 (Server 3)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314081&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620782&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314081&extension=ts
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314081&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 5" tvg-name="Hub Premier 5" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/XhX3oUI.png",Hub Premier 5
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032525&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 6" tvg-name="Hub Premier 6" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/9F7wNgI.png",Hub Premier 6 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1321.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 6" tvg-name="Hub Premier 6" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/9F7wNgI.png",Hub Premier 6 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146831
-
-#EXTINF:-1 tvg-id="Hub Premier 6" tvg-name="Hub Premier 6" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/9F7wNgI.png",Hub Premier 6 (Server 3)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314082&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314082&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620781&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314082&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 6" tvg-name="Hub Premier 6" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/9F7wNgI.png",Hub Premier 6
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032524&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 7" tvg-name="Hub Premier 7" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bVOyKEV.png",Hub Premier 7 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1320.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 7" tvg-name="Hub Premier 7" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bVOyKEV.png",Hub Premier 7 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146830
-
-#EXTINF:-1 tvg-id="Hub Premier 7" tvg-name="Hub Premier 7" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bVOyKEV.png",Hub Premier 7 (Server 3)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314083&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620780&extension=ts
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314083&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314083&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 7" tvg-name="Hub Premier 7" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bVOyKEV.png",Hub Premier 7
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032523&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 8" tvg-name="Hub Premier 8" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/stYijJ1.png",Hub Premier 8 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1319.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 8" tvg-name="Hub Premier 8" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/stYijJ1.png",Hub Premier 8 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146829
-
-#EXTINF:-1 tvg-id="Hub Premier 8" tvg-name="Hub Premier 8" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/stYijJ1.png",Hub Premier 8 (Server 3)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314084&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314084&extension=ts
-http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620779&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314084&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 8" tvg-name="Hub Premier 8" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/stYijJ1.png",Hub Premier 8
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032522&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 9" tvg-name="Hub Premier 9" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/TN8HGea.png",Hub Premier 9 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1318.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 9" tvg-name="Hub Premier 9" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/TN8HGea.png",Hub Premier 9 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146828
-
-#EXTINF:-1 tvg-id="Hub Premier 9" tvg-name="Hub Premier 9" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/TN8HGea.png",Hub Premier 9 (Server 3)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314085&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 9" tvg-name="Hub Premier 9" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/TN8HGea.png",Hub Premier 9
 http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620778&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314085&extension=ts
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314085&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 10" tvg-name="Hub Premier 10" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/h1jaQqc.png",Hub Premier 10 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1317.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 10" tvg-name="Hub Premier 10" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/h1jaQqc.png",Hub Premier 10 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314086&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314086&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314086&extension=ts
+#EXTINF:-1 tvg-id="Hub Premier 10" tvg-name="Hub Premier 10" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/h1jaQqc.png",Hub Premier 10
 http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620777&extension=ts
 
-#EXTINF:-1 tvg-id="Hub Premier 11" tvg-name="Hub Premier 11" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/l0rGLan.png",Hub Premier 11 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1316.ts
-
-#EXTINF:-1 tvg-id="Hub Premier 11" tvg-name="Hub Premier 11" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/l0rGLan.png",Hub Premier 11 (Server 2)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTINF:-1 tvg-id="Hub Premier 11" tvg-name="Hub Premier 11" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/l0rGLan.png",Hub Premier 11
 http://pro.abct.shop/play/live.php?mac=00:1A:79:0C:42:AE&stream=620776&extension=ts
-http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1314087&extension=ts
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1314087&extension=ts
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314087&extension=ts
 
 # --- HUB SPORTS CHANNELS ---
 
-#EXTINF:-1 tvg-id="Hub Sports 1" tvg-name="Hub Sports 1" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bhxPddO.png",Hub Sports 1 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470711.ts
-
-#EXTINF:-1 tvg-id="Hub Sports 1" tvg-name="Hub Sports 1" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bhxPddO.png",Hub Sports 1 (Server 2)
+#EXTINF:-1 tvg-id="Hub Sports 1" tvg-name="Hub Sports 1" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bhxPddO.png",Hub Sports 1
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=yadif
@@ -4416,7 +4081,7 @@ http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470711.ts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146827
 
-#EXTINF:-1 tvg-id="Hub Sports 1" tvg-name="Hub Sports 1" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bhxPddO.png",Hub Sports 1 (Server 3)
+#EXTINF:-1 tvg-id="Hub Sports 1" tvg-name="Hub Sports 1" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/bhxPddO.png",Hub Sports 1 (Server 2)
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=yadif
@@ -4426,17 +4091,7 @@ http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146827
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34778.ts
 
-#EXTINF:-1 tvg-id="Hub Sports 2" tvg-name="Hub Sports 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/NceGpxl.png",Hub Sports 2 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470712.ts
-
-#EXTINF:-1 tvg-id="Hub Sports 2" tvg-name="Hub Sports 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/NceGpxl.png",Hub Sports 2 (Server 2)
+#EXTINF:-1 tvg-id="Hub Sports 2" tvg-name="Hub Sports 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/NceGpxl.png",Hub Sports 2
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=yadif
@@ -4446,7 +4101,7 @@ http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470712.ts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146826
 
-#EXTINF:-1 tvg-id="Hub Sports 2" tvg-name="Hub Sports 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/NceGpxl.png",Hub Sports 2 (Server 3)
+#EXTINF:-1 tvg-id="Hub Sports 2" tvg-name="Hub Sports 2" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/NceGpxl.png",Hub Sports 2 (Server 2)
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=yadif
@@ -4456,17 +4111,7 @@ http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146826
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/34777.ts
 
-#EXTINF:-1 tvg-id="Hub Sports 3" tvg-name="Hub Sports 3" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/7H0Tbxy.png",Hub Sports 3 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470713.ts
-
-#EXTINF:-1 tvg-id="Hub Sports 3" tvg-name="Hub Sports 3" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/7H0Tbxy.png",Hub Sports 3 (Server 2)
+#EXTINF:-1 tvg-id="Hub Sports 3" tvg-name="Hub Sports 3" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/7H0Tbxy.png",Hub Sports 3
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:deinterlace=1
 #EXTVLCOPT:deinterlace-mode=yadif
@@ -4476,33 +4121,11 @@ http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470713.ts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://31.43.191.125:8080/vip9781785523997/cf645f65dca1/146825
 
-#EXTINF:-1 tvg-id="Hub Sports 4" tvg-name="Hub Sports 4" group-title="Starhub Sports Channels" tvg-logo="https://i.imgur.com/cvqJupU.png",Hub Sports 4 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470714.ts
-
-#EXTINF:-1 tvg-id="Hub Sports 5" tvg-name="Hub Sports 5" group-title="Starhub Sports Channels" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/StarHub_%282021%29.svg/960px-StarHub_%282021%29.svg.png",Hub Sports 5 (Server 1)
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1470715.ts
-
 # =====================================================
 # CATEGORY: SKY SPORTS CHANNELS
 # =====================================================
 
-# --- UK Channels ---
-
-#EXTINF:-1 group-title="Sky Sports Channels",UK: Sky Sports Action / NFL
+#EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" group-title="Sky Sports Channels",UK: Sky Sports Action / NFL
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png" group-title="Sky Sports Channels",UK: Sky Sports Cricket
@@ -4511,10 +4134,10 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ES
 #EXTINF:-1 tvg-chno="152" tvg-id="SkySp.F1.uk" tvg-name="Sky Sports F1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png" group-title="Sky Sports Channels",UK: Sky Sports F1
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
 
-#EXTINF:-1 group-title="Sky Sports Channels" tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png",UK: Sky Sports Football
+#EXTINF:-1 group-title="Sky Sports Channels" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",UK: Sky Sports Football
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524836
 
-#EXTINF:-1 group-title="Sky Sports Channels" tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png",UK: Sky Sports Football (Server 2)
+#EXTINF:-1 group-title="Sky Sports Channels" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",UK: Sky Sports Football (Server 2)
 http://tv.cloudcdn.me/live.ts?channelId=308&uid=10223&deviceMac=00:1A:79:07:07:43
 
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png" group-title="Sky Sports Channels",UK: Sky Sports Golf
@@ -4523,7 +4146,7 @@ https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=KZ
 #EXTINF:-1 tvg-chno="158" tvg-id="SkySp.PL.HD.uk" tvg-name="Sky Sports Premier League" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png" group-title="Sky Sports Channels",UK: Sky Sports Premier League HD
 http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
 
-#EXTINF:-1 group-title="Sky Sports Channels" tvg-logo="https://i.ibb.co.com/n1GRXhD/Skysport-shareext.png",UK: Sky Sports Premier League FHD
+#EXTINF:-1 group-title="Sky Sports Channels" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1303.png",UK: Sky Sports Premier League FHD
 http://tv.cloudcdn.me/live.ts?channelId=286&uid=10223&deviceMac=00:1A:79:07:07:43
 
 #EXTINF:-1 tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png" group-title="Sky Sports Channels",UK: Sky Sports Racing
@@ -4532,31 +4155,79 @@ https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=6b
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nLCng5F3/Sky-Sports-Tennis.png" group-title="Sky Sports Channels",UK: Sky Sports Tennis
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=wGBhgILq0m_ruFoAZOBOBw&e=2074182087&scheme=https
 
-# --- Italian Channels (IT) ---
-
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport 24
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sky_Sport_24_-_Logo_2020.svg/960px-Sky_Sport_24_-_Logo_2020.svg.png" group-title="Sky Sports Channels",IT: Sky Sport 24
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524841
 
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport Arena
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Sport_Arena_-_Logo_2020.svg/960px-Sky_Sport_Arena_-_Logo_2020.svg.png" group-title="Sky Sports Channels",IT: Sky Sport Arena
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524840
 
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport F1
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png" group-title="Sky Sports Channels",IT: Sky Sport F1
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524837
 
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport Golf
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Sport_Golf_Logo_2022.svg/960px-Sky_Sport_Golf_Logo_2022.svg.png" group-title="Sky Sports Channels",IT: Sky Sport Golf
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524835
 
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport MotoGP
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="Sky Sports Channels",IT: Sky Sport MotoGP
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524850
 
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport Basket
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Sky_Sport_Basket_-_Logo_2025.svg/960px-Sky_Sport_Basket_-_Logo_2025.svg.png" group-title="Sky Sports Channels",IT: Sky Sport Basket
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524834
 
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport Calcio
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Sky_Sport_Calcio.svg/960px-Sky_Sport_Calcio.svg.png" group-title="Sky Sports Channels",IT: Sky Sport Calcio
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524833
 
-#EXTINF:-1 group-title="Sky Sports Channels",IT: Sky Sport Uno
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="Sky Sports Channels",IT: Sky Sport Uno
 http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/524832
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png",DE: Sky Sport F1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://i.imgur.com/ChWdcRC.png",DE: Sky Sport Premier League
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://i.imgur.com/erx02nr.png",DE: Sky Sport Mix
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://i.imgur.com/kQ6cVNx.png",DE: Sky Sport Top Event
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://upload.wikimedia.org/wikipedia/de/c/ca/Sky_Sport_Bundesliga_2020.svg",DE: Sky Sport Bundesliga 1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/8/86/Sky_Sport_Bundesliga_2_Logo_2020.png/960px-Sky_Sport_Bundesliga_2_Logo_2020.png",DE: Sky Sport Bundesliga 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/d/de/Sky_Sport_Bundesliga_3_Logo_2020.png/960px-Sky_Sport_Bundesliga_3_Logo_2020.png",DE: Sky Sport Bundesliga 3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/f/f6/Sky_Sport_Bundesliga_4_Logo_2020.png/960px-Sky_Sport_Bundesliga_4_Logo_2020.png",DE: Sky Sport Bundesliga 4
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png",DE: Sky Sport Golf
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd
+
+#EXTINF:-1 group-title="Sky Sports Channels"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",DE: Sky Sport Tennis
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd
 
 # =====================================================
 # CATEGORY: FOX SPORTS AUSTRALIA
@@ -4618,40 +4289,44 @@ https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
 https://sbsw.b-cdn.net/StarSportsHD2/720p1m/video.m3u8
 
 # =====================================================
+# CATEGORY: SUPERSPORT AFRICA (DSTV)
+# =====================================================
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0zDOeky.png" group-title="SuperSport Africa (DStv)",SuperSport Blitz
+http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=396873&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0zDOeky.png" group-title="SuperSport Africa (DStv)",SuperSport Blitz (Backup)
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:E7:02:DD&stream=396873&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0c5Ox0o.png" group-title="SuperSport Africa (DStv)",SuperSport Cricket
+https://xtream.kbhub.online/live/kblivetv/kblivetv/158442.ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HNUwofZ.png" group-title="SuperSport Africa (DStv)",SuperSport Football
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=239083&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i9OI2m6.png" group-title="SuperSport Africa (DStv)",SuperSport Tennis
+http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=396878&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i9OI2m6.png" group-title="SuperSport Africa (DStv)",SuperSport Tennis (Backup)
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:E7:02:DD&stream=396878&extension=ts
+
+# =====================================================
 # CATEGORY: BEIN SPORTS NETWORK XTRA
 # =====================================================
 
-#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN SPORTS 1" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-logo="https://play-lh.googleusercontent.com/zFPHigI8l5v42ToIW88GatyY49SC4ohu_8lJcIFIz2GGqevVeSsNS41K_EARp1oJcYOwrSgQmiFq0JrhbbmqFw", beIN Sports 1 Australia FHD (Server 1)
+#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN SPORTS 1" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-logo="https://play-lh.googleusercontent.com/zFPHigI8l5v42ToIW88GatyY49SC4ohu_8lJcIFIz2GGqevVeSsNS41K_EARp1oJcYOwrSgQmiFq0JrhbbmqFw", beIN Sports 1 Australia FHD
 #EXTVLCOPT:https-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.cache.aiv-cdn.net/syd-nitro/live/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
 
-#EXTINF:-1 tvg-id="beIN Sports 1" tvg-name="beIN SPORTS 1" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/Vtk2cGI.png", beIN Sports 1 Australia FHD (Server 2)
-#EXTVLCOPT:https-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
-#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN SPORTS 2" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/vUJZSvs.png", beIN Sports 2 Australia FHD (Server 1)
+#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN SPORTS 2" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/vUJZSvs.png", beIN Sports 2 Australia FHD
 #EXTVLCOPT:https-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/syd-nitro/live/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
-#EXTINF:-1 tvg-id="beIN Sports 2" tvg-name="beIN SPORTS 2" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/vUJZSvs.png", beIN Sports 2 Australia FHD (Server 2)
-#EXTVLCOPT:https-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN SPORTS 3" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/UYSMao3.png", beIN Sports 3 Australia FHD (Server 1)
-#EXTVLCOPT:https-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/syd-nitro/live/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN SPORTS 3" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/UYSMao3.png", beIN Sports 3 Australia FHD (Server 2)
+#EXTINF:-1 tvg-id="beIN Sports 3" tvg-name="beIN SPORTS 3" group-title="beIN Sports Network XTRA" tvg-logo="https://i.imgur.com/UYSMao3.png", beIN Sports 3 Australia FHD
 #EXTVLCOPT:https-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
@@ -4662,144 +4337,118 @@ https://a83aivottlinear-a.akamaihd.net/OTTB/syd-nitro/live/clients/dash/enc/q4u5
 # --- BEIN SPORTS NEWS ---
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="beIN Sports Network XTRA",beIN Sports News Arabia (Server 1)
-http://pjoejspro.top:8080/live/pro2541771063401/bd930b6e975e/3641.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="beIN Sports Network XTRA",beIN Sports News Arabia (Server 2)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/27925.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="beIN Sports Network XTRA",beIN Sports News Arabia (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172855.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="beIN Sports Network XTRA",beIN Sports News Arabia (Server 4)
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/852.ts
 
-# --- BEIN SPORTS GLOBAL & 4K ---
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="beIN Sports Network XTRA",beIN Sports News Arabia (Server 2)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=971235&extension=ts
+
+# --- BEIN SPORTS GLOBAL ---
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="beIN Sports Network XTRA",beIN Sports Global Arabia (Server 1)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/986972.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="beIN Sports Network XTRA",beIN Sports Global Arabia (Server 2)
-http://bosstv.click:8080/live/18012689/77561563/172856.ts
-
-#EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/3/2026/05/4K-HDR-200x200-1.png" group-title="beIN Sports Network XTRA",beIN Sports 4K Arabia (Server 1)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/1441958.ts
-
-#EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/3/2026/05/4K-HDR-200x200-1.png" group-title="beIN Sports Network XTRA",beIN Sports 4K Arabia (Server 2)
-http://bosstv.click:8080/live/18012689/77561563/172858.ts
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=971236&extension=ts
 
 # --- BEIN SPORTS 1 - 9 ---
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports Network XTRA",beIN Sports 1 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports Network XTRA",beIN Sports 1 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="beIN Sports Network XTRA",beIN Sports 2 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="beIN Sports Network XTRA",beIN Sports 1 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156631&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="beIN Sports Network XTRA",beIN Sports 3 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports.jpg" group-title="beIN Sports Network XTRA",beIN Sports 1 Arabia (VIP)
+http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/841.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="beIN Sports Network XTRA",beIN Sports 4 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="beIN Sports Network XTRA",beIN Sports 2 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="beIN Sports Network XTRA",beIN Sports 5 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="beIN Sports Network XTRA",beIN Sports 2 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156630&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="beIN Sports Network XTRA",beIN Sports 6 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports2.jpg" group-title="beIN Sports Network XTRA",beIN Sports 2 Arabia (VIP)
+http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/842.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="beIN Sports Network XTRA",beIN Sports 7 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="beIN Sports Network XTRA",beIN Sports 3 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="beIN Sports Network XTRA",beIN Sports 8 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="beIN Sports Network XTRA",beIN Sports 3 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156629&extension=ts
 
-#EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" group-title="beIN Sports Network XTRA",beIN Sports 9 Arabia (Server 1)
-http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports3.jpg" group-title="beIN Sports Network XTRA",beIN Sports 3 Arabia (VIP)
+http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/843.ts
 
-# --- BEIN SPORTS ENGLISH & FRENCH ---
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="beIN Sports Network XTRA",beIN Sports 4 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-id="beINSportsEnglish1.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 1 FHD (Server 1)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/552082.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="beIN Sports Network XTRA",beIN Sports 4 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156628&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-id="beINSportsEnglish1.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 1 FHD (Server 2)
-http://bosstv.click:8080/live/18012689/77561563/172904.ts
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports4.jpg" group-title="beIN Sports Network XTRA",beIN Sports 4 Arabia (VIP)
+http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/844.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-id="beINSportsEnglish1.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 1 FHD (Server 3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="beIN Sports Network XTRA",beIN Sports 5 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="beIN Sports Network XTRA",beIN Sports 5 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156627&extension=ts
+
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports5.jpg" group-title="beIN Sports Network XTRA",beIN Sports 5 Arabia (VIP)
+http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/845.ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="beIN Sports Network XTRA",beIN Sports 6 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="beIN Sports Network XTRA",beIN Sports 6 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156626&extension=ts
+
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports.jpg" group-title="beIN Sports Network XTRA",beIN Sports 6 Arabia (VIP)
+http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/846.ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="beIN Sports Network XTRA",beIN Sports 7 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="beIN Sports Network XTRA",beIN Sports 7 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156625&extension=ts
+
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports.jpg" group-title="beIN Sports Network XTRA",beIN Sports 7 Arabia (VIP)
+http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/847.ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="beIN Sports Network XTRA",beIN Sports 8 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="beIN Sports Network XTRA",beIN Sports 8 Arabia (NX)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1156624&extension=ts
+
+#EXTINF:-1 tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" group-title="beIN Sports Network XTRA",beIN Sports 9 Arabia (Apple)
+http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
+
+# --- BEIN SPORTS ENGLISH ---
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-id="beINSportsEnglish1.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 1 SD
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/848.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-id="beINSportsEnglish1.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 1 FHD (Server 4)
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1313535&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-id="beINSportsEnglish1.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 1 FHD
+http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1313533&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" tvg-id="beINSportsEnglish2.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 2 FHD (Server 1)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/552083.ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uqVwDrB.png" tvg-id="beINSportsEnglish1.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 1 HEVC
+http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1313535&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" tvg-id="beINSportsEnglish2.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 2 FHD (Server 2)
-http://bosstv.click:8080/live/18012689/77561563/172905.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" tvg-id="beINSportsEnglish2.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 2 FHD (Server 3)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" tvg-id="beINSportsEnglish2.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 2 SD
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/849.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" tvg-id="beINSportsEnglish2.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 2 FHD (Server 4)
-http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1313536&extension=ts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" tvg-id="beINSportsEnglish2.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 2 FHD
+http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1313534&extension=ts
 
-#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports.jpg" group-title="beIN Sports Network XTRA",beIN Sports English 3 FHD (Server 1)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" tvg-id="beINSportsEnglish2.qa@SD" group-title="beIN Sports Network XTRA",beIN Sports English 2 HEVC
+http://mag.tivi-one-iptv.net/play/live.php?mac=00:1B:79:45:22:5B&stream=1313536&extension=ts
+
+#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/sports/beinsports.jpg" group-title="beIN Sports Network XTRA",beIN Sports English 3 SD
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/850.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tXqMkzA.png" group-title="beIN Sports Network XTRA",beIN Sports French 1 (Server 1)
-http://bosstv.click:8080/live/18012689/77561563/172906.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EG48QI7.png" group-title="beIN Sports Network XTRA",beIN Sports French 2 (Server 1)
-http://bosstv.click:8080/live/18012689/77561563/172907.ts
 
 # --- BEIN SPORTS XTRA ---
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 1 Arabia (Server 1)
-http://pjoejspro.top:8080/live/pro2541771063401/bd930b6e975e/3638.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 1 Arabia (Server 2)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/551262.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 1 Arabia (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172908.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 1 Arabia (Server 4)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 1 Arabia
 http://31.43.191.125:8080/live/vip6821768502490/6c17bae55394/856.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 2 Arabia (Server 1)
-http://pjoejspro.top:8080/live/pro2541771063401/bd930b6e975e/3639.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 2 Arabia (Server 2)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/551251.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 2 Arabia (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172909.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 3 Arabia (Server 1)
-http://pjoejspro.top:8080/live/pro2541771063401/bd930b6e975e/3640.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 3 Arabia (Server 2)
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/551250.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 3 Arabia (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172910.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uJosqHh.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 4 Arabia
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/418514.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uJosqHh.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 5 Arabia
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/418511.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uJosqHh.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 6 Arabia
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/334070.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uJosqHh.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 7 Arabia
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/334069.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uJosqHh.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 8 Arabia
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/334057.ts
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/uJosqHh.png" group-title="beIN Sports Network XTRA",beIN Sports XTRA 9 Arabia
-http://trevonix.cc:80/live/2T1UQWKFYMV355Z/uGDIcWCwY5/334040.ts
 
 # --- BEIN SPORTS PREMIUM & MAX ---
 
@@ -4861,8 +4510,20 @@ http://qwerty365.live:80/Rabah101961/ce2Qx77/83
 
 ---
 
-#EXTINF:-1 group-title="beIN Sports Network XTRA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/BeIN_Sports_logo_%28horizontal_version%29.svg/960px-BeIN_Sports_logo_%28horizontal_version%29.svg.png",beIN Sports USA
-http://dns1.hsk8f.cyou:80/YBqpkhgz/ADA3BAD8/529441
+#EXTINF:-1 group-title="beIN Sports Network XTRA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/BeIN_Sports_logo_%282017%29.png?utm_source=ms.wikipedia.org&utm_campaign=index&utm_content=original",beIN Sports USA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+
+#EXTINF:-1 group-title="beIN Sports Network XTRA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/BeIN_Sports_logo_%28horizontal_version%29.svg/960px-BeIN_Sports_logo_%28horizontal_version%29.svg.png",beIN Sports en Español USA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+
+#EXTINF:-1 group-title="beIN Sports Network XTRA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/BeIN_Sports_logo_%28horizontal_version%29.svg/960px-BeIN_Sports_logo_%28horizontal_version%29.svg.png",beIN Sports 3 USA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
 
 ---
 
@@ -4896,71 +4557,168 @@ https://bein-xtra-xumo.amagi.tv/playlist.m3u8
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
 
 # =====================================================
-# CATEGORY: BEIN MEDIA GROUP ARABIA
+# CATEGORY: BEIN ENTERTAINMENT ARABIA
 # =====================================================
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Gourmet
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Gourmet HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1358
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 1 Premiere
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Gourmet HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862845&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 1 Premiere HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1360
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 2 Action
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 1 Premiere HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862853&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 2 Action HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1361
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 3 Drama
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 2 Action HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862852&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 3 Drama HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1362
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 4 Family
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 3 Drama HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862851&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 4 Family HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1363
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 1
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Movies 4 Family HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862850&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 1 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1365
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 2
-#EXTVLCOPT:network-caching=10000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=yadif
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 1 HD (Backup)
+http://154.73.52.233:8000/play/a007/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 1 HD (Backup 2)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862849&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 2 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1366
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 2 HD (Backup)
+http://154.73.52.233:8000/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="beIN Entertainment (Arabia)" group-logo="https://images.seeklogo.com/logo-png/51/2/bein-media-group-logo-png_seeklogo-518356.png",beIN Series 2 HD (Backup 2)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862848&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="beIN Entertainment (Arabia)",beIN Drama HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862847&extension=ts
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="beIN Entertainment (Arabia)",Food Network HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862846&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="beIN Entertainment (Arabia)",Fatafeat HD
+http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1352
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="beIN Entertainment (Arabia)",Fatafeat HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862844&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="beIN Entertainment (Arabia)",beIN Star Movies HD
+http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1356
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="beIN Entertainment (Arabia)",beIN Star Movies HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862841&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TD8d1eQ.png" group-title="beIN Entertainment (Arabia)",beIN Star World HD
+http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TD8d1eQ.png" group-title="beIN Entertainment (Arabia)",beIN Star World HD (Backup)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862838&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XD1Tpet.png" group-title="beIN Entertainment (Arabia)",beIN Star Action HD
+http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="beIN Entertainment (Arabia)",BBC Earth HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862837&extension=ts
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="beIN Entertainment (Arabia)",Animal Planet HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862835&extension=ts
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="beIN Entertainment (Arabia)",National Geographic HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862834&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HoeaQJC.png" group-title="beIN Entertainment (Arabia)",National Geographic Wild HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862833&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KMcR9z9.png" group-title="beIN Entertainment (Arabia)",HGTV HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862832&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="beIN Entertainment (Arabia)",Jeem TV HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862830&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="beIN Entertainment (Arabia)",Baraem TV HD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862829&extension=ts
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="beIN Entertainment (Arabia)",Cartoonito HD (AR)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862826&extension=ts
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" group-title="beIN Entertainment (Arabia)",Cartoon Network Arabic SD
+http://149.100.11.252:8000/play/a056/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_HD_logo.svg/960px-Cartoon_Network_HD_logo.svg.png" group-title="beIN Entertainment (Arabia)",Cartoon Network HD (AR)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=862824&extension=ts
+
+# =====================================================
+# CATEGORY: BEIN ENTERTAINMENT OD ARABIA
+# =====================================================
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i0RMIdh.png" group-title="beIN Entertainment OD (Arabia)",beIN Box Office 1 UHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594489&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RKQZWWn.png" group-title="beIN Entertainment OD (Arabia)",beIN Box Office 2 UHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594486&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 1 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594505&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 2 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594504&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 3 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594503&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 4 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594502&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 5 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594501&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 6 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594500&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 7 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594499&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 8 Movies UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594498&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 2023 1 UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1030184&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 2023 2 UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1060628&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 2023 3 UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1060627&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 2023 4 UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1060626&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 1 Kids UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594497&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 2 Kids UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594496&extension=ts
+
+#EXTINF:-1 group-title="beIN Entertainment OD (Arabia)",beIN On Demand 3 Kids UHD (4K)
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=594495&extension=ts
 
 # =====================================================
 # CATEGORY: NOW TV CHANNELS
@@ -5000,23 +4758,44 @@ http://tv.cloudcdn.me/live.ts?channelId=129134&uid=10223&deviceSn=84F4AB37DF6E6&
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l2dzMGa.png" group-title="NOW TV Channels",Now Sports Premier League 1
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032487&extension=ts
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/l2dzMGa.png" group-title="NOW TV Channels",Now Sports Premier League 1 (Server 2)
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=1032487&extension=ts
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yVCWN1c.png" group-title="NOW TV Channels",Now Sports Premier League 2
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032486&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yVCWN1c.png" group-title="NOW TV Channels",Now Sports Premier League 2 (Server 2)
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=1032486&extension=ts
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxakZgk.png" group-title="NOW TV Channels",Now Sports Premier League 3
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032485&extension=ts
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oxakZgk.png" group-title="NOW TV Channels",Now Sports Premier League 3 (Server 2)
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=1032485&extension=ts
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/evqQoh9.png" group-title="NOW TV Channels",Now Sports Premier League 4
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032484&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/evqQoh9.png" group-title="NOW TV Channels",Now Sports Premier League 4 (Server 2)
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=1032484&extension=ts
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eAsPUx2.png" group-title="NOW TV Channels",Now Sports Premier League 5
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032483&extension=ts
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eAsPUx2.png" group-title="NOW TV Channels",Now Sports Premier League 5 (Server 2)
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=1032483&extension=ts
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q2GQzb9.png" group-title="NOW TV Channels",Now Sports Premier League 6
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032482&extension=ts
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/q2GQzb9.png" group-title="NOW TV Channels",Now Sports Premier League 6 (Server 2)
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=1032482&extension=ts
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CrysMbr.png" group-title="NOW TV Channels",Now Sports Premier League 7
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032481&extension=ts
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CrysMbr.png" group-title="NOW TV Channels",Now Sports Premier League 7 (Server 2)
+http://line.darktv-pro.cc/play/live.php?mac=A0:BB:3E:01:66:D9&stream=1032481&extension=ts
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CrysMbr.png" group-title="NOW TV Channels",Now Sports Premier League 8
 http://atk97.online/play/live.php?mac=00:1A:79:B3:63:DA&stream=1032481&extension=ts
@@ -5272,7 +5051,7 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ES
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GR7E6CW6C7XSQL3R36FTRRWW/19146/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0c5Ox0o.png" group-title="Cricket Channels",Supersports Cricket Africa
-http://88.99.102.41:8181/live/SPORTSPACK@1/7dh37jhdg93@!92!@53/317.ts
+https://xtream.kbhub.online/live/kblivetv/kblivetv/158442.ts
 
 #EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Cricket Channels",Cricket Gold (1080p)
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
@@ -6116,158 +5895,41 @@ http://fr.magtr.cc:8080/live/1244668849566168/1244668849566168/352808.m3u8
 # CATEGORY: ALWAN ARABIA CHANNELS
 # =====================================================
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 1 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/592088.m3u8
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700758.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 1 FHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1341000&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 1 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738894.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 2 FHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1340999&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 1 FHD (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172911.ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 3 FHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1340998&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 2 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/592091.m3u8
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700757.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 4 FHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1340997&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 2 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738893.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 5 FHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1340996&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 2 FHD (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172912.ts
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 6 FHD
+http://vision-ott.net:80/play/live.php?mac=00:1a:79:29:51:54&stream=1340995&extension=ts
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 3 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/592094.m3u8
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700756.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 3 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738892.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 3 FHD (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172913.ts
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 4 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/592097.m3u8
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700755.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 4 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738891.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 4 FHD (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172914.ts
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 5 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/592100.m3u8
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700754.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 5 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738890.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 5 FHD (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172915.ts
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 6 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/592103.m3u8
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700753.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 6 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738889.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 6 FHD (Server 3)
-http://bosstv.click:8080/live/18012689/77561563/172916.ts
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 7 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700752.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 7 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738888.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 8 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700751.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 8 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738887.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 9 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700750.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 9 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738886.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 10 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700749.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kz83MT7F/image.png" group-title="Alwan Arabia Channels",Alwan Arriyadiya 10 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738885.m3u8
-
-#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2024/05/f1-tv-logo-1.png" group-title="Alwan Arabia Channels",Alwan F1 FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700747.m3u8
-
-#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2024/05/f1-tv-logo-1.png" group-title="Alwan Arabia Channels",Alwan F1 FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738883.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/UFC_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Alwan Arabia Channels",Alwan UFC FHD (Server 1)
-http://live.8kultra.org:80/live/@berr@d@17/@L@R@y/700748.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/UFC_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Alwan Arabia Channels",Alwan UFC FHD (Server 2)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738884.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 1 FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738869.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 1 FHD (Server 2)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 1 FHD
 http://moultv.online/play/live.php?mac=00:1A:79:25:bb:59&stream=1388723&extension=ts
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 2 FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738868.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 2 FHD (Server 2)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 2 FHD
 http://moultv.online/play/live.php?mac=00:1A:79:25:bb:59&stream=1388724&extension=ts
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 3 FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738867.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aflam 4 FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738866.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Mosalsalat FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738862.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Mosalsalat FHD (Server 2)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Mosalsalat FHD
 http://moultv.online/play/live.php?mac=00:1A:79:25:bb:59&stream=1388727&extension=ts
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Mosalsalat+ FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738858.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Turkey FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738865.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Turkey FHD (Server 2)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Turkey FHD
 http://moultv.online/play/live.php?mac=00:1A:79:25:bb:59&stream=1388728&extension=ts
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Atfal FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738863.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Atfal FHD (Server 2)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Atfal FHD
 http://moultv.online/play/live.php?mac=00:1A:79:25:bb:59&stream=1388726&extension=ts
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Alwathaeqye FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738864.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Alwathaeqye FHD (Server 2)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Alwathaeqye FHD
 http://moultv.online/play/live.php?mac=00:1A:79:25:bb:59&stream=1388725&extension=ts
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Anime FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738857.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Bollywood FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738860.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Korea FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738859.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/33/1/alwan-logo-png_seeklogo-330734.png" group-title="Alwan Arabia Channels",Alwan Aghani FHD (Server 1)
-http://sharkiptvpro.xyz:80/live/8518189808/4124267911/738861.m3u8
 
 # =====================================================
 # CATEGORY: USA SATTELITE CHANNELS
